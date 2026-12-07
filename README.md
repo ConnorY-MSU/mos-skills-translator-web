@@ -5,6 +5,8 @@ duties into resume and interview language civilian employers recognize.
 
 CSCI 331 final project, Connor Yetter.
 
+**Live site:** https://mos-skills-translator-web.vercel.app
+
 ## Features
 
 - Guided four-step translator with editable resume lines, copy, text download and print to PDF
