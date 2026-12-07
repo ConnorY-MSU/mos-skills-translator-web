@@ -17,8 +17,9 @@ CSCI 331 final project, Connor Yetter.
 
 ## Built with
 
-Next.js (App Router), React, a cached API route handler, the browser
-localStorage, Clipboard and print APIs, and the Node.js built-in test runner.
+Next.js (App Router, `next/image`, `next/font`), React, a cached API route handler,
+hand-written responsive CSS and SVG gauges, the browser localStorage, Clipboard and
+print APIs, and the Node.js built-in test runner.
 
 ## Layout
 
@@ -39,3 +40,7 @@ localStorage, Clipboard and print APIs, and the Node.js built-in test runner.
 ## Credits
 
 Job listings: [Jobicy](https://jobicy.com).
+
+Photos are U.S. Marine Corps images via DVIDS (3d Marine Division; Sgt. Jacqueline C. Parsons).
+The appearance of U.S. Department of Defense visual information does not imply or
+constitute endorsement.

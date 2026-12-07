@@ -1,27 +1,43 @@
 import Link from 'next/link';
+import { Inter, Space_Grotesk } from 'next/font/google';
+import Header, { Mark } from '@/components/Header';
 import './globals.css';
 
+const body = Inter({ subsets: ['latin'], variable: '--font-body' });
+const display = Space_Grotesk({ subsets: ['latin'], variable: '--font-display' });
+
 export const metadata = {
-  title: 'MOS Skills Translator',
+  title: { default: 'MOS Skills Translator', template: '%s | MOS Skills Translator' },
   description: 'Turn military experience into resume and interview language civilian employers recognize.',
 };
 
+export const viewport = { themeColor: '#0f1b33' };
+
 export default function RootLayout({ children }) {
   return (
-    <html lang="en">
+    <html lang="en" className={`${body.variable} ${display.variable}`}>
       <body>
         <a className="skip" href="#main">Skip to content</a>
-        <header>
-          <Link href="/" className="brand">MOS Skills Translator</Link>
-          <nav aria-label="Main">
-            <Link href="/translate">Translate</Link>
-            <Link href="/match">Match a posting</Link>
-            <Link href="/jobs">Live jobs</Link>
-            <Link href="/about">About</Link>
-          </nav>
-        </header>
+        <Header />
         <main id="main">{children}</main>
-        <footer>A student project by Connor Yetter. Not affiliated with the U.S. Marine Corps or Department of Defense.</footer>
+        <footer className="site-footer">
+          <div className="wrap footer-grid">
+            <div>
+              <div className="brand"><Mark /><span>MOS Skills Translator</span></div>
+              <p>Say what you did. Get understood.</p>
+            </div>
+            <nav aria-label="Footer">
+              <Link href="/translate">Translate</Link>
+              <Link href="/match">Match a posting</Link>
+              <Link href="/jobs">Live jobs</Link>
+              <Link href="/about">About and privacy</Link>
+            </nav>
+            <p className="fine">
+              A student project by Connor Yetter. Not affiliated with the U.S. Marine Corps or the Department of Defense.
+              The appearance of U.S. Department of Defense visual information does not imply or constitute endorsement.
+            </p>
+          </div>
+        </footer>
       </body>
     </html>
   );
