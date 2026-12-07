@@ -1,10 +1,12 @@
+import PageHero from '@/components/PageHero';
+
 export const metadata = { title: 'About' };
 
 export default function Page() {
   return (
+    <>
+    <PageHero photo="recon" eyebrow="About" title="Why this exists" lead="Built for the gap between what veterans did and what employers hear." />
     <div className="wrap page narrow">
-      <span className="eyebrow">About</span>
-      <h1>Why this exists</h1>
       <p className="lead">Veterans often carry real responsibility that never reaches their resume in words a hiring manager or applicant tracking system will recognize.</p>
       <p>This site began as a user experience design project, informed by interviews with Marine veterans, and was then built as a working web app.</p>
       <h2>How it works</h2>
@@ -18,5 +20,6 @@ export default function Page() {
       <h2>Limits</h2>
       <p>It covers five Marine Corps infantry and special operations specialties. Check that every line is true, and follow your own disclosure obligations.</p>
     </div>
+    </>
   );
 }

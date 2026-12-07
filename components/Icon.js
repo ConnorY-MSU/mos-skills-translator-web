@@ -13,6 +13,10 @@ const PATHS = {
   search: 'M11 4a7 7 0 1 0 0 14 7 7 0 0 0 0-14zm5 12 5 5',
   lock: 'M6 11h12v9H6zM8.5 11V8a3.5 3.5 0 0 1 7 0v3',
   external: 'M14 4h6v6M20 4l-9 9M18 14v6H4V6h6',
+  menu: 'M4 7h16M4 12h16M4 17h16',
+  close: 'M6 6l12 12M18 6 6 18',
+  shield: 'M12 3l8 3v6c0 5-3.5 8-8 9-4.5-1-8-4-8-9V6zM9 12l2 2 4-4',
+  chat: 'M4 5h16v11H9l-5 4zM8 9h8M8 12h5',
 };
 
 export default function Icon({ name, size = 18 }) {

@@ -11,7 +11,7 @@ export const metadata = {
   description: 'Turn military experience into resume and interview language civilian employers recognize.',
 };
 
-export const viewport = { themeColor: '#0f1b33' };
+export const viewport = { themeColor: '#0a1224' };
 
 export default function RootLayout({ children }) {
   return (
@@ -26,11 +26,16 @@ export default function RootLayout({ children }) {
               <div className="brand"><Mark /><span>MOS Skills Translator</span></div>
               <p>Say what you did. Get understood.</p>
             </div>
-            <nav aria-label="Footer">
+            <nav aria-label="Tools">
+              <strong>Tools</strong>
               <Link href="/translate">Translate</Link>
               <Link href="/match">Match a posting</Link>
               <Link href="/jobs">Live jobs</Link>
+            </nav>
+            <nav aria-label="Project">
+              <strong>Project</strong>
               <Link href="/about">About and privacy</Link>
+              <Link href="/credits">Photo credits</Link>
             </nav>
             <p className="fine">
               A student project by Connor Yetter. Not affiliated with the U.S. Marine Corps or the Department of Defense.

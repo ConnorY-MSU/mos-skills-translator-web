@@ -41,6 +41,6 @@ print APIs, and the Node.js built-in test runner.
 
 Job listings: [Jobicy](https://jobicy.com).
 
-Photos are U.S. Marine Corps images via DVIDS (3d Marine Division; Sgt. Jacqueline C. Parsons).
-The appearance of U.S. Department of Defense visual information does not imply or
-constitute endorsement.
+Photos are public domain U.S. Marine Corps images via DVIDS; see the `/credits` page
+and `lib/photos.js`. The appearance of U.S. Department of Defense visual information
+does not imply or constitute endorsement.
